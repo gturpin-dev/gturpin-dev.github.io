@@ -1,0 +1,113 @@
+/* gturpin.dev: one readable column, the colours of Training Timer, nothing loaded from elsewhere. */
+
+:root {
+    --background: #0D1117;
+    --surface:    #161B22;
+    --border:     #30363D;
+    --text:       #F0F6FC;
+    --muted:      #8B949E;
+    --link:       #3D7AF5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+}
+
+main,
+header,
+footer {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+header {
+    padding-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+header .site {
+    font-weight: 800;
+    color: var(--text);
+    text-decoration: none;
+}
+
+main {
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+}
+
+h1 {
+    font-size: 1.75rem;
+    line-height: 1.25;
+    margin: 1.5rem 0 0.25rem;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin: 2rem 0 0.5rem;
+}
+
+h3 {
+    font-size: 1.05rem;
+    margin: 1.25rem 0 0.25rem;
+}
+
+a {
+    color: var(--link);
+}
+
+.updated,
+.lead {
+    color: var(--muted);
+}
+
+.notice {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    color: var(--muted);
+}
+
+dl {
+    margin: 0;
+}
+
+dt {
+    font-weight: 700;
+    margin-top: 1rem;
+}
+
+dd {
+    margin: 0;
+}
+
+ul {
+    padding-left: 1.25rem;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: var(--muted);
+}
